@@ -1,0 +1,13 @@
+{
+  "ckpt": "./checkpoints/FD002_nan_debug_Sv8/best_model.pt",
+  "dataset": "FD002",
+  "mc_samples": 50,
+  "metrics": {
+    "rmse_mc": 15.029720306396484,
+    "picp": 0.4517374517374517,
+    "mpiw": 0.17192192019201152,
+    "nmpiw": 2.627573326501515,
+    "crps": 8.884028434753418,
+    "ece": 0.06535488773773077
+  }
+}

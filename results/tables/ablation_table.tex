@@ -1,0 +1,12 @@
+\begin{table}[t]\centering
+\caption{Ablation study on C-MAPSS FD002 and FD004 (mean $\pm$ std over 5 seeds).}
+\label{tab:ablation}
+\begin{tabular}{lcccc}\hline
+Variant & \multicolumn{2}{c}{FD002} & \multicolumn{2}{c}{FD004}\\
+ & RMSE & NASA & RMSE & NASA\\\hline
+full & 14.51 $\pm$ 0.33 & 1047.33 $\pm$ 49.40 & 15.94 $\pm$ 0.30 & 1973.05 $\pm$ 484.72\\
+no\_physics & 14.96 $\pm$ 0.15 & 1337.64 $\pm$ 215.18 & 15.55 $\pm$ 0.23 & 1902.80 $\pm$ 143.84\\
+no\_moe\_reg & 14.75 $\pm$ 0.31 & 1318.85 $\pm$ 171.95 & 14.91 $\pm$ 0.36 & 1096.18 $\pm$ 104.66\\
+no\_routing\_sup & 14.72 $\pm$ 0.01 & 1393.85 $\pm$ 86.67 & 15.87 $\pm$ 0.59 & 2531.01 $\pm$ 871.10\\
+single\_expert & 15.04 $\pm$ 0.32 & 1173.85 $\pm$ 93.51 & 17.03 $\pm$ 0.56 & 2159.98 $\pm$ 550.59\\
+\hline\end{tabular}\end{table}

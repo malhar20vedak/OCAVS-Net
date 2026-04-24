@@ -1,0 +1,11 @@
+{
+  "tag": "FD004_full_s43",
+  "dataset": "FD004",
+  "ablation": "full",
+  "seed": 43,
+  "result": {
+    "rmse": 16.24192237854004,
+    "mae": 10.380895614624023,
+    "nasa_score": 2457.771240234375
+  }
+}

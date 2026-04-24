@@ -1,0 +1,23 @@
+# Python Virtual Environments
+venv/
+env/
+.venv/
+
+# Datasets & Logs
+*.csv
+*.txt
+*.h5
+data/
+dataset/
+logs/
+
+# Saved Model Weights
+*.pt
+*.pth
+*.keras
+*.weights
+
+# Python Cache & Mac OS files
+__pycache__/
+*.pyc
+.DS_Store

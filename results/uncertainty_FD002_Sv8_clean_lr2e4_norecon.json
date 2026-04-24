@@ -1,0 +1,15 @@
+{
+  "ckpt": "./checkpoints/FD002_Sv8_clean_lr2e4_norecon/best_model.pt",
+  "dataset": "FD002",
+  "mc_samples": 50,
+  "route_noise_std": 0.2,
+  "residual_std": 15.654319763183594,
+  "metrics": {
+    "rmse_mc": 13.281914373084266,
+    "picp": 0.9382239382239382,
+    "mpiw": 0.358279319840659,
+    "nmpiw": 2.6186940921993584,
+    "crps": 7.090656591728326,
+    "ece": 0.018182082285942584
+  }
+}

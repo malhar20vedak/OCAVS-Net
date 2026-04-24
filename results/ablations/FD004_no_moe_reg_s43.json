@@ -1,0 +1,11 @@
+{
+  "tag": "FD004_no_moe_reg_s43",
+  "dataset": "FD004",
+  "ablation": "no_moe_reg",
+  "seed": 43,
+  "result": {
+    "rmse": 15.27292537689209,
+    "mae": 12.205368995666504,
+    "nasa_score": 991.5211181640625
+  }
+}

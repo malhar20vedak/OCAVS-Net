@@ -1,0 +1,11 @@
+{
+  "tag": "FD002_single_expert_s42",
+  "dataset": "FD002",
+  "ablation": "single_expert",
+  "seed": 42,
+  "result": {
+    "rmse": 14.720727920532227,
+    "mae": 11.037100791931152,
+    "nasa_score": 1080.341064453125
+  }
+}

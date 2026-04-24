@@ -1,0 +1,11 @@
+{
+  "tag": "FD002_no_physics_s43",
+  "dataset": "FD002",
+  "ablation": "no_physics",
+  "seed": 43,
+  "result": {
+    "rmse": 14.810392379760742,
+    "mae": 10.079041481018066,
+    "nasa_score": 1552.8232421875
+  }
+}

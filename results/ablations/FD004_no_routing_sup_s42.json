@@ -1,0 +1,11 @@
+{
+  "tag": "FD004_no_routing_sup_s42",
+  "dataset": "FD004",
+  "ablation": "no_routing_sup",
+  "seed": 42,
+  "result": {
+    "rmse": 15.283884048461914,
+    "mae": 9.706366539001465,
+    "nasa_score": 1659.9051513671875
+  }
+}
